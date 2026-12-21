@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Sign in · Teamflow</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/auth.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand auth-brand" href="/login.html"><span class="brand-mark">T</span><span>teamflow</span></a>
+    <p class="eyebrow">WELCOME BACK</p>
+    <h1>Sign in to your workspace</h1>
+    <p class="auth-subtitle">Pick up where your team left off.</p>
+    <div class="notice" role="alert" aria-live="polite" data-auth-message hidden></div>
+    <form class="form-stack" data-auth-form="login" novalidate>
+      <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@company.com"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="128" placeholder="Your password"></label>
+      <button class="button button-primary button-wide" type="submit"><span data-submit-label>Sign in</span><span aria-hidden="true">→</span></button>
+    </form>
+    <p class="auth-switch">New to Teamflow? <a href="/register.html">Create an account</a></p>
+    <p class="auth-footnote">Need an administrator account? Ask your workspace owner to set one up.</p>
+  </main>
+</body>
+</html>

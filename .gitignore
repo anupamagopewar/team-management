@@ -1,0 +1,22 @@
+# Environment secrets
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Dependencies
+node_modules/
+
+# SQLite database files and backups
+*.db
+*.db-shm
+*.db-wal
+*.backup-*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

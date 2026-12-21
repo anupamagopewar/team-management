@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f7fb">
+  <title>Projects · Teamflow</title><link rel="stylesheet" href="/css/styles.css">
+  <script defer src="/js/api.js"></script><script defer src="/js/shell.js"></script><script defer src="/js/projects.js"></script>
+</head>
+<body><div class="app-layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/index.html"><span class="brand-mark">T</span><span>teamflow</span></a><p class="nav-caption">WORKSPACE</p>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="/index.html"><span class="nav-icon">⌂</span> Overview</a><a class="nav-link active" href="/projects.html"><span class="nav-icon">▦</span> Projects</a><a class="nav-link" href="/tasks.html"><span class="nav-icon">✓</span> Tasks</a><a class="nav-link" href="/team.html"><span class="nav-icon">♧</span> Team</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="user-summary"><div class="avatar" data-avatar>U</div><div class="user-summary-copy"><strong data-user-name>User</strong><span data-user-role>Member</span></div></div><button class="sidebar-action" type="button" data-logout>Log out <span aria-hidden="true">↗</span></button></div>
+  </aside>
+  <main class="main-content"><header class="topbar"><button class="icon-button mobile-menu" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle>☰</button><div class="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><strong>Projects</strong></div><div class="topbar-user"><span class="online-dot"></span><span data-user-name>User</span></div></header>
+    <div class="page-wrap"><div class="notice" role="status" aria-live="polite" data-notice hidden></div>
+      <section class="page-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h1>Projects</h1><p class="page-subtitle">Keep goals, people, and work in one place.</p></div><div class="heading-actions"><button class="button button-primary" type="button" data-create-project><span aria-hidden="true">＋</span> Create Project</button><p class="permission-hint" data-project-permission hidden>Project creation is limited to Administrators and Managers.</p></div></section>
+      <section class="content-panel">
+        <div class="list-toolbar"><form class="search-form" data-project-search><label class="sr-only" for="project-search">Search projects</label><span aria-hidden="true">⌕</span><input id="project-search" type="search" name="search" placeholder="Search projects…" maxlength="120"><button class="button button-secondary button-small" type="submit">Search</button></form><span class="result-count" data-project-count>Loading…</span></div>
+        <div class="project-grid" data-project-list><div class="loading-state"><span class="spinner"></span> Loading projects…</div></div>
+      </section>
+    </div>
+  </main>
+</div>
+<dialog class="app-dialog" data-project-dialog aria-labelledby="project-dialog-title"><form class="form-stack" data-project-form novalidate><div class="dialog-heading"><div><p class="eyebrow">PROJECT DETAILS</p><h2 id="project-dialog-title">New project</h2></div><button class="icon-button" type="button" aria-label="Close dialog" data-close-project>×</button></div><input type="hidden" name="projectId"><label>Project name<input name="name" type="text" required maxlength="120" placeholder="e.g. Website refresh"></label><label>Description<textarea name="description" rows="4" maxlength="2000" placeholder="What are you working toward?"></textarea></label><div class="form-actions"><button class="button button-secondary" type="button" data-close-project>Cancel</button><button class="button button-primary" type="submit"><span data-project-submit>Save project</span></button></div></form></dialog>
+<dialog class="app-dialog detail-dialog" data-project-details aria-labelledby="project-details-title"><div class="form-stack"><div class="dialog-heading"><div><p class="eyebrow">PROJECT OVERVIEW</p><h2 id="project-details-title">Project</h2></div><button class="icon-button" type="button" aria-label="Close dialog" data-close-details>×</button></div><p class="detail-description" data-project-description></p><p class="detail-meta" data-project-meta></p><div class="form-actions"><a class="button button-secondary" data-project-tasks href="/tasks.html">View tasks</a><a class="button button-primary" data-project-team href="/team.html">Manage team</a></div></div></dialog>
+</body></html>
